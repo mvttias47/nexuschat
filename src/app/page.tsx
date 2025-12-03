@@ -511,29 +511,7 @@ export default function NexusChat() {
               </div>
 
               <div>
-                <h3 className="uppercase tracking-[0.15em] text-[11px] text-slate-400 mb-2">
-                  Próximos pasos
-                </h3>
-                <ul className="space-y-1 text-[11px] text-slate-400 list-disc list-inside">
-                  <li>
-                    Integrar menú y disponibilidad usando la tabla{' '}
-                    <code className="bg-slate-900 px-1 rounded">
-                      productos
-                    </code>
-                    .
-                  </li>
-                  <li>
-                    Conectar el chatbot a la tabla{' '}
-                    <code className="bg-slate-900 px-1 rounded">faqs</code>.
-                  </li>
-                  <li>
-                    Agregar plantillas de respuesta desde{' '}
-                    <code className="bg-slate-900 px-1 rounded">
-                      plantillas_mensaje
-                    </code>
-                    .
-                  </li>
-                </ul>
+               
               </div>
             </aside>
           </div>

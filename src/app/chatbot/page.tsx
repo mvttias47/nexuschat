@@ -217,7 +217,7 @@ export default function ChatbotPage() {
       )
     }
   }
-
+  
   const eliminarPlantilla = async (id: string) => {
     if (!confirm('¿Eliminar esta plantilla?')) return
     const { error } = await supabase
